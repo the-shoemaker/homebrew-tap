@@ -7,6 +7,7 @@ Homebrew casks for my Mac apps:
 | [Dynamite](https://github.com/the-shoemaker/Dynamite) | `dynamite` | status updates in the notch |
 | [Elyxar](https://github.com/the-shoemaker/Elyxar) | `elyxar` | lyrics for whatever is playing |
 | [EyeDrop](https://github.com/the-shoemaker/EyeDrop) | `eyedrop` | color picker that shows every pixel |
+| [viebTune](https://github.com/the-shoemaker/viebTune) | `viebtune` | music player for your own Plex or Jellyfin server |
 
 Install one like this, with the name from the table:
 
