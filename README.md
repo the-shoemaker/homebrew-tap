@@ -1,6 +1,14 @@
 # the-shoemaker/tap
 
-Homebrew casks for [Elyxar](https://github.com/the-shoemaker/Elyxar).
+Homebrew casks for my Mac apps:
+
+| App | Name | What it does |
+| --- | --- | --- |
+| [Dynamite](https://github.com/the-shoemaker/Dynamite) | `dynamite` | status updates in the notch |
+| [Elyxar](https://github.com/the-shoemaker/Elyxar) | `elyxar` | lyrics for whatever is playing |
+| [EyeDrop](https://github.com/the-shoemaker/EyeDrop) | `eyedrop` | color picker that shows every pixel |
+
+Install one like this, with the name from the table:
 
 ```sh
 brew tap the-shoemaker/tap
@@ -8,4 +16,4 @@ brew trust --cask the-shoemaker/tap/elyxar
 brew install --cask the-shoemaker/tap/elyxar
 ```
 
-The cask is updated automatically with each Elyxar release.
+The casks are updated with each release.
