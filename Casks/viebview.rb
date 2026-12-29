@@ -1,6 +1,6 @@
 cask "viebview" do
-  version "1.23.0"
-  sha256 "0aa510b8055a04568a3c86be399e74c8c842c67fafec17f0fc5312c406c1e2de"
+  version "1.25.0"
+  sha256 "9c7878fc590ec14fce52b091c1dc4b91fa404dac5a4d9f6e931539f4835235a4"
 
   url "https://github.com/the-shoemaker/viebView/releases/download/v#{version}/viebView-#{version}.zip"
   name "viebView"
