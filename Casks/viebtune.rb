@@ -1,6 +1,6 @@
 cask "viebtune" do
-  version "1.8.0"
-  sha256 "1399bab981241dfec2c5ebf7f326fbd9d982cae6cda6784a00db5d3347c4e5e2"
+  version "1.9.3"
+  sha256 "3c2bd8c9dab31892cc12c8c7d89cc120e061ed24b96dbf95af12e027b891c9a7"
 
   url "https://github.com/the-shoemaker/viebTune/releases/download/v#{version}/viebTune-#{version}.zip"
   name "viebTune"
