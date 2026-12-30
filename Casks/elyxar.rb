@@ -1,8 +1,8 @@
 # Homebrew cask template. scripts/release.sh fills in VERSION, SHA256 and REPO
 # and pushes the result to the tap named in release.config.
 cask "elyxar" do
-  version "1.1.1"
-  sha256 "0470ddd10147ae7cd0c74461fa07b8ed1383d160d1fc1c6df38033fb30f14b4d"
+  version "1.1.2"
+  sha256 "2a757bf1d53e62af18fd157c3dc8a2b3d2a31e7534fcb3c3b971aa9765c202ca"
 
   url "https://github.com/the-shoemaker/Elyxar/releases/download/v#{version}/Elyxar-#{version}.zip"
   name "Elyxar"
