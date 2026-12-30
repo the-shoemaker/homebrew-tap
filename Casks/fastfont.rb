@@ -1,6 +1,6 @@
 cask "fastfont" do
-  version "1.0.0"
-  sha256 "0cbfa3f3a33383afd70bbbeac72b04777a20e5477d46b135233d7281754c7edb"
+  version "1.1.0"
+  sha256 "566adafcbff0f38e5d300c8c01035e239509e0a249d1c0d07adcdb5d97dccc97"
 
   url "https://github.com/the-shoemaker/FastFont/releases/download/v#{version}/FastFont-#{version}.zip"
   name "FastFont"
