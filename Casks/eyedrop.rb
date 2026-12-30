@@ -1,6 +1,6 @@
 cask "eyedrop" do
-  version "1.1.2"
-  sha256 "96a5874472a8c5f45bcc6baeb2c608cf7b2abc8f2830649259e6ec620128b580"
+  version "1.1.3"
+  sha256 "9c061df4b0b3234686fcec197d202b63a9291d5dfeee4b3839234fc510da26ed"
 
   url "https://github.com/the-shoemaker/EyeDrop/releases/download/v#{version}/EyeDrop-#{version}.zip"
   name "EyeDrop"
