@@ -1,8 +1,8 @@
 cask "dynamite" do
-  version "1.2.1"
-  sha256 "3ebc73bf68044d7ff1f65c3ed7495cc8635ecd54ea180c62037639eea9e3281f"
+  version "1.2.2"
+  sha256 "c152c7ff636a66a25afcd96bac1e6d40664299439977b46a22e031a6b9441a84"
 
-  url "https://github.com/the-shoemaker/Dynamite/releases/download/v#{version}/Dynamite-23.zip"
+  url "https://github.com/the-shoemaker/Dynamite/releases/download/v#{version}/Dynamite-24.zip"
   name "Dynamite"
   desc "Compact, animated status updates in the notch or a floating pill"
   homepage "https://github.com/the-shoemaker/Dynamite"
