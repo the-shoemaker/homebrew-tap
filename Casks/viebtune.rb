@@ -1,6 +1,6 @@
 cask "viebtune" do
-  version "1.9.3"
-  sha256 "3c2bd8c9dab31892cc12c8c7d89cc120e061ed24b96dbf95af12e027b891c9a7"
+  version "1.15.0"
+  sha256 "e845255de4d5cee375869b8d26f90a3345214eb804f63499c6115d39462ec63e"
 
   url "https://github.com/the-shoemaker/viebTune/releases/download/v#{version}/viebTune-#{version}.zip"
   name "viebTune"
@@ -21,6 +21,8 @@ cask "viebtune" do
   zap trash: [
     "~/Library/Application Support/viebTune",
     "~/Library/Caches/ch.nsbmedia.viebtune",
+    "~/Library/Containers/ch.nsbmedia.viebtune.widgets",
+    "~/Library/Group Containers/FYFNLYKN86.ch.nsbmedia.viebtune",
     "~/Library/HTTPStorages/ch.nsbmedia.viebtune",
     "~/Library/Preferences/ch.nsbmedia.viebtune.plist",
     "~/Library/Saved Application State/ch.nsbmedia.viebtune.savedState",
